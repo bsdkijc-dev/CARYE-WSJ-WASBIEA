@@ -1,0 +1,86 @@
+{
+  "phase": "Phase 3 \u2014 Local Synthetic Analysis & Distributional Simulation",
+  "synthetic_only": true,
+  "external_causal_claim_allowed": false,
+  "communities_count": 12,
+  "high_deficit_communities_gt_075": 8,
+  "flood_or_salinity_prone_communities": 5,
+  "total_paid_employment_scenarios_across_7_domains": 1200,
+  "paid_apprenticeship_scenarios": 200,
+  "median_apprenticeship_stipend_idr_synth": 2400000,
+  "worker_safety_right_to_refuse_coverage_pct": 100.0,
+  "grievance_non_retaliatory_coverage_pct": 100.0,
+  "climate_rapid_crew_ready_pct": 53.3,
+  "enterprise_viable_after_reserve_pct": 60.5,
+  "enterprise_by_delay": [
+    {
+      "late_payment_delay_days_synth": 0,
+      "count": 31,
+      "viable_pct": 45.2,
+      "median_net_m_idr": -0.66
+    },
+    {
+      "late_payment_delay_days_synth": 15,
+      "count": 48,
+      "viable_pct": 62.5,
+      "median_net_m_idr": 5.77
+    },
+    {
+      "late_payment_delay_days_synth": 30,
+      "count": 38,
+      "viable_pct": 65.8,
+      "median_net_m_idr": 5.44
+    },
+    {
+      "late_payment_delay_days_synth": 45,
+      "count": 44,
+      "viable_pct": 68.2,
+      "median_net_m_idr": 6.46
+    },
+    {
+      "late_payment_delay_days_synth": 60,
+      "count": 39,
+      "viable_pct": 56.4,
+      "median_net_m_idr": 0.82
+    }
+  ],
+  "distributional_finance_summary": [
+    {
+      "strategy": "preventive_maintenance",
+      "tariff_structure": "flat_tariff_no_subsidy",
+      "scenarios": 40,
+      "avg_annual_cost_m_idr": 134.62,
+      "avg_reserve_ratio": 0.85,
+      "avg_poor_burden_pct": 2.97
+    },
+    {
+      "strategy": "preventive_maintenance",
+      "tariff_structure": "progressive_with_lifeline_subsidy",
+      "scenarios": 32,
+      "avg_annual_cost_m_idr": 119.84,
+      "avg_reserve_ratio": 0.8,
+      "avg_poor_burden_pct": 3.49
+    },
+    {
+      "strategy": "reactive_breakdown_only",
+      "tariff_structure": "flat_tariff_no_subsidy",
+      "scenarios": 39,
+      "avg_annual_cost_m_idr": 132.95,
+      "avg_reserve_ratio": 0.83,
+      "avg_poor_burden_pct": 2.78
+    },
+    {
+      "strategy": "reactive_breakdown_only",
+      "tariff_structure": "progressive_with_lifeline_subsidy",
+      "scenarios": 39,
+      "avg_annual_cost_m_idr": 120.9,
+      "avg_reserve_ratio": 0.84,
+      "avg_poor_burden_pct": 2.91
+    }
+  ],
+  "charts_generated": [
+    "reports/figures/01_community_wash_equity_baseline.png",
+    "reports/figures/02_distributional_maintenance_finance.png",
+    "reports/figures/03_enterprise_viability_and_payment_delays.png"
+  ]
+}
