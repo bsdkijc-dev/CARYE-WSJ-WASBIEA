@@ -1,0 +1,163 @@
+{
+  "agent_code": "CARYE-WSJ-WASBIEA",
+  "version": "1.0.0",
+  "synthetic_flag": true,
+  "seed": 20261221,
+  "created_at": "2026-12-21",
+  "currency": "IDR",
+  "reference_period": "2026-Q4 (synthetic assumption)",
+  "total_tables": 25,
+  "total_rows": 4732,
+  "tables": {
+    "rural_communities": {
+      "row_count": 12,
+      "column_count": 33,
+      "csv_file": "rural_communities.csv",
+      "synthetic_flag": true
+    },
+    "aggregate_youth_segments": {
+      "row_count": 500,
+      "column_count": 32,
+      "csv_file": "aggregate_youth_segments.csv",
+      "synthetic_flag": true
+    },
+    "wash_infrastructure_categories": {
+      "row_count": 100,
+      "column_count": 30,
+      "csv_file": "wash_infrastructure_categories.csv",
+      "synthetic_flag": true
+    },
+    "water_system_scenarios": {
+      "row_count": 150,
+      "column_count": 30,
+      "csv_file": "water_system_scenarios.csv",
+      "synthetic_flag": true
+    },
+    "water_om_employment_scenarios": {
+      "row_count": 200,
+      "column_count": 49,
+      "csv_file": "water_om_employment_scenarios.csv",
+      "synthetic_flag": true
+    },
+    "water_quality_monitoring_scenarios": {
+      "row_count": 150,
+      "column_count": 50,
+      "csv_file": "water_quality_monitoring_scenarios.csv",
+      "synthetic_flag": true
+    },
+    "sanitation_service_chain_scenarios": {
+      "row_count": 200,
+      "column_count": 50,
+      "csv_file": "sanitation_service_chain_scenarios.csv",
+      "synthetic_flag": true
+    },
+    "desludging_scenarios": {
+      "row_count": 150,
+      "column_count": 50,
+      "csv_file": "desludging_scenarios.csv",
+      "synthetic_flag": true
+    },
+    "wastewater_treatment_scenarios": {
+      "row_count": 150,
+      "column_count": 49,
+      "csv_file": "wastewater_treatment_scenarios.csv",
+      "synthetic_flag": true
+    },
+    "sludge_management_scenarios": {
+      "row_count": 150,
+      "column_count": 50,
+      "csv_file": "sludge_management_scenarios.csv",
+      "synthetic_flag": true
+    },
+    "drainage_blue_green_infrastructure_scenarios": {
+      "row_count": 200,
+      "column_count": 50,
+      "csv_file": "drainage_blue_green_infrastructure_scenarios.csv",
+      "synthetic_flag": true
+    },
+    "wash_enterprise_scenarios": {
+      "row_count": 200,
+      "column_count": 32,
+      "csv_file": "wash_enterprise_scenarios.csv",
+      "synthetic_flag": true
+    },
+    "wash_skills_profiles": {
+      "row_count": 250,
+      "column_count": 28,
+      "csv_file": "wash_skills_profiles.csv",
+      "synthetic_flag": true
+    },
+    "apprenticeship_first_job_scenarios": {
+      "row_count": 200,
+      "column_count": 32,
+      "csv_file": "apprenticeship_first_job_scenarios.csv",
+      "synthetic_flag": true
+    },
+    "worker_safety_scenarios": {
+      "row_count": 250,
+      "column_count": 32,
+      "csv_file": "worker_safety_scenarios.csv",
+      "synthetic_flag": true
+    },
+    "youth_inclusion_scenarios": {
+      "row_count": 200,
+      "column_count": 31,
+      "csv_file": "youth_inclusion_scenarios.csv",
+      "synthetic_flag": true
+    },
+    "climate_resilience_scenarios": {
+      "row_count": 150,
+      "column_count": 30,
+      "csv_file": "climate_resilience_scenarios.csv",
+      "synthetic_flag": true
+    },
+    "procurement_demand_scenarios": {
+      "row_count": 150,
+      "column_count": 29,
+      "csv_file": "procurement_demand_scenarios.csv",
+      "synthetic_flag": true
+    },
+    "maintenance_finance_scenarios": {
+      "row_count": 150,
+      "column_count": 31,
+      "csv_file": "maintenance_finance_scenarios.csv",
+      "synthetic_flag": true
+    },
+    "grievance_redress_scenarios": {
+      "row_count": 150,
+      "column_count": 31,
+      "csv_file": "grievance_redress_scenarios.csv",
+      "synthetic_flag": true
+    },
+    "regulatory_instruments": {
+      "row_count": 150,
+      "column_count": 31,
+      "csv_file": "regulatory_instruments.csv",
+      "synthetic_flag": true
+    },
+    "regulatory_provisions": {
+      "row_count": 300,
+      "column_count": 28,
+      "csv_file": "regulatory_provisions.csv",
+      "synthetic_flag": true
+    },
+    "policy_interventions": {
+      "row_count": 200,
+      "column_count": 28,
+      "csv_file": "policy_interventions.csv",
+      "synthetic_flag": true
+    },
+    "evidence_records": {
+      "row_count": 300,
+      "column_count": 27,
+      "csv_file": "evidence_records.csv",
+      "synthetic_flag": true
+    },
+    "evaluation_indicators": {
+      "row_count": 120,
+      "column_count": 30,
+      "csv_file": "evaluation_indicators.csv",
+      "synthetic_flag": true
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CARYE-WSJ-WASBIEA Common Metadata Schema",
+  "type": "object",
+  "required": [
+    "record_id",
+    "synthetic_flag",
+    "justice_dimension",
+    "privacy_classification"
+  ],
+  "properties": {
+    "record_id": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "source_id": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "source_type": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "source_url": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "source_title": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "source_date": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "verification_date": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "legal_status": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "synthetic_flag": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "confidence_level": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "geographic_scope": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "service_category": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "occupation_category": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "employment_type": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "justice_dimension": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "human_rights_nexus": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "vulnerable_group_focus": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "remedy_pathway_type": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "data_quality_status": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "privacy_classification": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "approval_status": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "created_at": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    },
+    "updated_at": {
+      "type": [
+        "string",
+        "boolean",
+        "null"
+      ]
+    }
+  }
+}

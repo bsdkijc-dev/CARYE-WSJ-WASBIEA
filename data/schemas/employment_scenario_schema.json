@@ -1,0 +1,127 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CARYE-WSJ-WASBIEA Employment Scenario Schema",
+  "type": "object",
+  "required": [
+    "occupation_id",
+    "occupation_title",
+    "wage_assumption",
+    "right_to_refuse_trigger"
+  ],
+  "properties": {
+    "occupation_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "occupation_title": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "service_demand_basis": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "task_description": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "skill_requirements": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "qualification_requirements": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "supervision_requirements": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "estimated_workload": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "employment_duration": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "payment_model": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "wage_assumption": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "payment_protection_terms": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "operating_cost_assumption": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "worker_safety_requirements": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "right_to_refuse_trigger": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "equipment_requirements": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "grievance_channel_ref": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "employer_or_customer_category": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "demand_verification_status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    }
+  }
+}
